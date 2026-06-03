@@ -1,13 +1,38 @@
+/* Butun sahifa uchun umumiy stil */
 body {
+  font-family: Arial, sans-serif; /* shrift */
+  background-color: #f5f5f5;      /* och kulrang fon */
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Input maydoni */
+input[type="text"] {
+  padding: 8px 12px;          /* ichki bo'shliq */
+  border: 1px solid #ccc;     /* chegara */
+  border-radius: 4px;         /* burchak yumaloqlash */
+  font-size: 16px;
+  width: 300px;
+}
+
+/* Barcha tugmalar */
+button {
+  padding: 8px 16px;
+  margin-left: 8px;
+  background-color: #4caf50; /* yashil rang */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;           /* sichqoncha ko'rsatgichi qo'l shaklida */
+  font-size: 14px;
+}
+
+/* Tugma ustiga kelganda */
+button:hover {
+  background-color: #45a049; /* biroz to'qroq yashil */
+}
+
+/* O'chirish tugmasi alohida rang */
+button.delete {
+  background-color: #f44336; /* qizil */
 }
